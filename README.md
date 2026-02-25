@@ -71,7 +71,8 @@ This project is about predicting whether a customer is likely to **leave a subsc
 
 ## 📈 Example Output
 
-* Accuracy: ~79-80%
-* F1 Score: balanced between churn and non-churn
-* Feature importance plot showing the top churn drivers
+- Accuracy: 0.7615330021291696
+- F1 Score: 0.6207674943566591
+- ROC-AUC: 0.8413560153969362
+
 
